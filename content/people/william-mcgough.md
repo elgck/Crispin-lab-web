@@ -26,6 +26,7 @@ interests: ["Kidney cancer", "Early detection", "Non-contrast CT", "Deep learnin
 #     year: 2026
 #     pdf: "/files/posters/my-poster.pdf"
 selected:
+  - "10.1038/s44360-026-00223-w"
   - "10.1109/ISBI56570.2024.10635401"
   - "10.1017/pcm.2022.9"
 ---

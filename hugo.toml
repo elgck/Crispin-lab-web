@@ -19,7 +19,7 @@ relativeURLs = true
   # ── Job advert pop-up ─────────────────────────────────────
   # Shows on every page until the closing date. Set enabled = false to hide it.
   [params.vacancy]
-    enabled = true
+    enabled = false   # closed 29 Nov 2026 — set to true and update the fields below for the next advert
     title = "Postdoctoral Research Associate in Agentic AI for Cancer Care"
     summary = "Join the IMPACT-OC consortium developing multi-agent AI for ovarian cancer across imaging, genomics, histopathology and clinical records."
     url = "https://www.cam.ac.uk/jobs/postdoctoral-research-associate-in-agentic-ai-for-cancer-care-fixed-term-rd51541"
